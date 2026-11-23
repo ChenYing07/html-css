@@ -1,7 +1,7 @@
 # The box model: my answers
 
 ## 1. Which element is the parent panel?
-.activity-panel
+<article class="activity-panel">
 
 ## 2. Which CSS rule controls the space inside the panel border?
 padding control the space inside the panel border
