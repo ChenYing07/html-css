@@ -26,9 +26,15 @@ body {
 
 .topic-card {
   border-color: #d7e3f4;
-  border-radius: 1rem;
+  border-radius: 2rem;
 }
 
 .form-slice {
   background-color: #eef5ff;
+}
+
+.club-card{
+  background-color: #d6d6d6;
+  border: 1px solid #18212f;
+  border-radius: 1rem;
 }

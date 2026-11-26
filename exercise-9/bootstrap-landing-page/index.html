@@ -10,17 +10,25 @@
   </head>
   <body>
     <header id="home">
-      <nav>
-        <div>
-          <a href="#home">Neighborhood Studio</a>
-          <button type="button" aria-label="Toggle navigation">
-            <span>Menu</span>
+      <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="#">Neighbourhood Studio</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainMenu"
+            aria-controls="mainMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+           >
+            <span class="navbar-toggler-icon"></span>
           </button>
-          <div id="mainMenu">
-            <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#services">Services</a></li>
-              <li><a href="#contact">Contact</a></li>
+          <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto">
+             <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+             <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
             </ul>
           </div>
         </div>
@@ -28,23 +36,25 @@
     </header>
 
     <main>
-      <section class="hero-section" aria-labelledby="page-title">
-        <div>
-          <div>
-            <div>
+      <section class="hero-section py-5" aria-labelledby="page-title">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
               <p class="eyebrow">Local creative support</p>
               <h1 id="page-title">A simple page for a small studio.</h1>
-              <p>
+              <p class="lead">
                 Use Bootstrap classes to make this page responsive, readable,
                 and easier to scan.
               </p>
-              <a href="#contact">Book a session</a>
+             <div class="d-flex flex-column flex-sm-row">
+              <a class="btn btn-primary btn-lg" href="#contact">Book a session</a>
+             </div>
             </div>
 
-            <div>
+            <div class="col-lg-6">
               <div class="info-panel">
-                <p>What the page should show</p>
-                <ul>
+                <p class="mb-2 fw-bold">What the page should show</p>
+                <ul class="mb-0">
                   <li>responsive navbar</li>
                   <li>hero layout</li>
                   <li>three service cards</li>
@@ -57,8 +67,8 @@
       </section>
 
       <section id="services" class="services-section" aria-labelledby="services-title">
-        <div>
-          <div>
+        <div class="container">
+          <div class="row mb-4">
             <p class="eyebrow">Services</p>
             <h2 id="services-title">Choose what Bootstrap should handle.</h2>
             <p>
@@ -67,60 +77,78 @@
             </p>
           </div>
 
-          <div>
-            <article class="service-card">
-              <h3>Planning</h3>
-              <p>Turn an idea into a short page outline.</p>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+              <article class="card h-100 service-card">
+                <div class="card-body">
+                 <h3 class="h5 card-title">Planning</h3>
+                 <p class="card-text">Turn an idea into a short page outline.</p>
+                </div>
+              </article> 
+            </div>
+          
+           <div class="col">
+            <article class="card h-100 service-card">
+              <div class="card-body">
+               <h3 class="h5 card-title">Design review</h3>
+               <p class="card-text">Check spacing, typography, and visual hierarchy.</p>
+              </div>
             </article>
-
-            <article class="service-card">
-              <h3>Design review</h3>
-              <p>Check spacing, typography, and visual hierarchy.</p>
-            </article>
-
-            <article class="service-card">
-              <h3>Launch check</h3>
-              <p>Test the page at mobile and desktop widths.</p>
-            </article>
+           </div> 
+           
+           <div class="col">
+             <article class="card h-100 service-card">
+               <div class="card-body">
+                 <h3 class="h5 card-title">Launch check</h3>
+                 <p class="card-text">Test the page at mobile and desktop widths.</p>
+               </div> 
+             </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="contact-section" aria-labelledby="contact-title">
-        <div>
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2 id="contact-title">Send a message.</h2>
-            <form>
-              <div>
-                <div>
-                  <label for="name">Name</label>
-                  <input id="name" type="text">
-                </div>
+      <section id="contact" class="contact-section py-5" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <div class="card border-0 shadow-sm">
+                <div class="card-body p-4 p-md-5">
+                   <p class="eyebrow">Contact</p>
+                   <h2 id="contact-title">Send a message.</h2>
+                   <form>
+                     <div class="row">
+                       <div clas="col-sm-2">
+                         <label class="form-label" for="name">Name</label>
+                         <input class="form-control" id="name" type="text">
+                       </div>
 
-                <div>
-                  <label for="email">Email</label>
-                  <input id="email" type="email">
-                </div>
+                       <div class="col-md-6">
+                         <label class="form-label" for="email">Email</label>
+                         <input class="form-control" id="email" type="email">
+                       </div>
 
-                <div>
-                  <label for="message">Message</label>
-                  <textarea id="message" rows="4"></textarea>
-                </div>
+                       <div class="col-12">
+                         <label class="form-label" for="message">Message</label>
+                         <textarea class="form-control" id="message" rows="4"></textarea>
+                       </div>
 
-                <div>
-                  <button type="submit">Send message</button>
-                </div>
+                       <div class="col-12">
+                         <button class="btn btn-primary" type="submit">Send message</button>
+                       </div>
+                     </div> 
+                   </form> 
+                </div>    
               </div>
-            </form>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <div>
-        <p>Neighborhood Studio</p>
+      <div class="bg-black p-4 border-top">
+       <p class="text-center text-white fs-4">Neighborhood Studio</p>
       </div>
     </footer>
   </body>

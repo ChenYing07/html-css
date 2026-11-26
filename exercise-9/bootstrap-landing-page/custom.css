@@ -14,9 +14,19 @@ body {
   text-transform: uppercase;
 }
 
-.info-panel,
-.service-card {
+.info-panel{
   border: 1px solid #d7e3f4;
   border-radius: 1rem;
   background-color: #ffffff;
+  padding: 2rem;
+}
+
+.services-card{
+  border: 1px solid #d7e3f4;
+  border-radius: 1rem;
+  background-color: #ffffff;
+}
+
+.services-section{
+  margin-top: 2rem;
 }
