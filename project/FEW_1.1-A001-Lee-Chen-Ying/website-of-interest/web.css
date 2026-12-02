@@ -1,4 +1,89 @@
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 .gamemode-image{
  max-width: 250px;
  border: 1px solid ;
+}
+
+.nav-link{
+ color: rgb(255, 255, 255);
+}
+
+.site-header{
+ background-color: rgb(4, 5, 61);
+}
+
+.title-text{
+ color: rgb(200, 170, 110);
+}
+
+.button {
+  display: inline-block;
+  padding: 20px 28px;
+  border-radius: 999px;
+  font-weight: 900;
+  text-decoration: none;
+  color: rgb(200, 170, 110)
+}
+
+.primary-button{
+ background-color: rgb(200, 170, 110);
+ color: #ffffff;
+}
+
+.secondary-button{
+ color: rgb(200, 170, 110);
+ border-radius: 3px solid rgb(200, 170, 110);
+}
+
+.button:hover,
+.button:focus {
+  outline: 3px solid rgb(200, 170, 110);
+  outline-offset: 3px;
+}
+
+.primary-button:hover,
+.primary-button:focus {
+  background-color: rgb(200, 170, 110);
+}
+
+.secondary-button:hover,
+.secondary-button:focus {
+  color: rgb(200, 170, 110);
+}
+
+.other-image{
+  max-width: 300px;
+  max-height: 150px;
+}
+
+.other-card{
+  border-radius: 3px solid;
+}
+
+.champion-page{
+  background-color: rgb(5, 7, 85);
+}
+
+.section-intro,
+.champion-header{
+  color: #ffffff;
+}
+
+.gamemode-section,
+.other-section{
+  background-color: rgb(41, 4, 100);
+}
+
+.card{
+  background-color: rgb(4, 5, 61);
 }
