@@ -8,8 +8,10 @@
     <link rel="stylesheet" href="web.css">
     <script defer src="vendor\bootstrap-5.3.9\js\bootstrap.bundle.min.js"></script>
   </head>
-
-  <header class="site-header sticky-top">
+ 
+  <body>
+    <main>
+   <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg border-bottom" aria-label="Main navigation">
       <div class="container">
         <a class="navbar-brand fw-bold" href="index.html">
@@ -41,13 +43,54 @@
     </nav>
   </header>
 
-  <body>
-  <main>
-    <section>
+    <section class="home-section">
       <div class="container">
-        
-        
+        <div class="row d-flex justify-content-center align-items-center text-center">
+          <div class="col-lg-7">
+            <h1 class="text-white">WELCOME TO</h1>
+            <img src="images-web/League of Legends styled.webp" alt="League of Legends logo">
+          </div>
+          <div class="col-lg-6">
+            <a class="button primary-button" href="#Overview">Take a look</a>
+          </div>
+        </div>
+    </section>
 
+    <section id="Overview" class="overview-section">
+      <div class="container">
+        <div class="row">
+          <div class="col">
+        <h2 class="text-white fw-bold">What is League of Legends?</h2>
+        <p class="text-white lead">League of Legends is a team-based strategy game where two teams of five powerful champions face off to destroy the other’s base.</p>
+        <div class="col">
+          <h3 class="text-white">How to play?</h3>
+          <article class="card h-100">
+               <div class="card-body">
+                <p class="objective-number">01</p>
+                <p class="card-text">There are five positions that make up the recommended team comp for the game. Each lane lends itself to certain kinds of champions and roles—try them all or lock in to the lane that calls you.</p>
+              </div>
+            </article>
+            <article class="card h-100">
+               <div class="card-body">
+                <p class="objective-number">02</p>
+                <p class="card-text">Your team needs to clear at least one lane to get to the enemy Nexus. Blocking your path are defense structures called turrets and inhibitors. Each lane has three turrets and one inhibitor, and each Nexus is guarded by two turrets.</p>
+              </div>
+            </article>
+            <article class="card h-100">
+               <div class="card-body">
+                <p class="objective-number">03</p>
+                <p class="card-text">In between the lanes is the jungle, where neutral monsters and jungle plants reside. The two most important monsters are Baron Nashor and the Drakes. Killing these units grants unique buffs for your team and can also turn the tide of the game.</p>
+              </div>
+            </article>
+            <article class="card h-100">
+               <div class="card-body">
+                <p class="objective-number">04</p>
+                <p class="card-text">The Nexus is the heart of both teams’ bases. Destroy the enemy’s Nexus first to win the game.</p>
+              </div>
+            </article>
+        </div>
+        </div>
+      </div>
       </div>
     </section>
   </main>

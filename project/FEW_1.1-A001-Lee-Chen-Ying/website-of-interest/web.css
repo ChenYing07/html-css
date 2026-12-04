@@ -2,7 +2,7 @@ html,
 body {
   overflow-x: hidden;
   max-width: 100%;
-  background-color: rgb(4, 5, 61)
+  background-color: rgb(5, 7, 85);
 }
 
 img {
@@ -25,6 +25,7 @@ img {
 
 .title-text{
  color: rgb(200, 170, 110);
+ border-collapse: 2px solid rgb(155, 105, 5);
 }
 
 .button {
@@ -38,7 +39,7 @@ img {
 
 .primary-button{
  background-color: rgb(200, 170, 110);
- color: #ffffff;
+ color: #000000;
 }
 
 .secondary-button{
@@ -54,7 +55,7 @@ img {
 
 .primary-button:hover,
 .primary-button:focus {
-  background-color: rgb(200, 170, 110);
+  background-color: rgb(151, 127, 80);
 }
 
 .secondary-button:hover,
@@ -81,10 +82,6 @@ img {
   color: #ffffff;
 }
 
-.other-section{
-  background-color: rgb(41, 4, 100);
-}
-
 .card{
   background-color: rgb(4, 5, 61);
 }
@@ -94,4 +91,31 @@ img {
   max-height: 150px;
   min-width: 150px;
   min-height: 150px;
+}
+
+.home-section {
+    min-height: calc(100dvh - 80px);
+    background-image:
+     linear-gradient(
+      rgba(4, 15, 25, 0.45),
+      rgba(4, 15, 25, 0.55)
+    ),
+     url("images-web/Locke-2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.objective-number{
+  color:  rgb(200, 170, 110);
+  font-size: 40px;
+}
+
+.card-text{
+  color: #ffffff;
+  font-size: 18px;
 }
