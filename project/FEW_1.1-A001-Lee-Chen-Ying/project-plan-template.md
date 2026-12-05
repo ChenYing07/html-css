@@ -8,25 +8,25 @@ Use this plan before and during project week. Keep the notes short, so that you 
 | --- | --- |
 | Site purpose | |
 | Audience | |
-| Five pages or five sections | |
+| Five pages or five sections |five sections |
 | Colors and fonts | |
 | Layout method | |
 | Main responsive change | |
 
 | Page or section | Main content | Asset needed |
 | --- | --- | --- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | Introduction | |
+| 2 | skills | |
+| 3 | My hobbies | |
+| 4 | My highschool | |
+| 5 | Contact |  |
 
 ## Website of Interest
 
 | Decision | Your plan |
 | --- | --- |
-| Topic | |
-| Site purpose | |
+| Topic | League of Legends |
+| Site purpose | Giving some info about the game|
 | Audience | |
 | Five pages or five sections | |
 | Colors and fonts | |
