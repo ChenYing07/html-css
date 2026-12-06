@@ -60,3 +60,10 @@
 .card{
   background-color: #ffffff;
 }
+
+@media (min-width: 390px) {
+  .brand-mark{
+    max-width: 80px;
+    max-height: 80px;
+  }
+}

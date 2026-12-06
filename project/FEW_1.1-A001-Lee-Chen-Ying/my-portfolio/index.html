@@ -8,7 +8,8 @@
     <link rel="stylesheet" href="portfolio.css">
     <script defer src="vendor/bootstrap-5.3.9/js/bootstrap.bundle.min.js"></script>
   </head>
-
+  
+  <body>
   <header id="home" class="site-header sticky-top">
       <nav class="navbar navbar-expand-lg border-bottom" aria-label="Main navigation">
         <div class="container nav-inner">
@@ -32,7 +33,6 @@
               <li class="nav-item"><a class="nav-link" href="#myhighschool">Highschool</a></li>
               <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
             </ul>
-            <a class="btn btn-primary btn-lg contact-link" href="#contact">Start a project</a>
           </div>
         </div>
       </nav>
@@ -63,7 +63,7 @@
             <div class="col-12 col-md-4">
              <article class="card h-100 service-item">
                <div class="card-body">
-                <h2 class="h5 card-title">HTML</h2>
+                <h3 class="h5 card-title">HTML</h3>
                 <div class="d-flex justify-content-center">
                 <img class="skill-image" src="images-portfolio/html.png" alt="html 5 logo">
                 </div>
@@ -74,7 +74,7 @@
             <div class="col-12 col-md-4">
             <article class="card h100 service-item">
               <div class="card-body">
-              <h2 class="h5 card-title">CSS</h2>
+              <h3 class="h5 card-title">CSS</h3>
               <div class="d-flex justify-content-center">
               <img class="skill-image" src="images-portfolio/css.png" alt="CSS logo">
               </div>
@@ -100,7 +100,7 @@
       <section id="hobbies" class="hobbies-section" aria-labelledby="my-hobbies">
         <div class="container text-center py-5">
           <p class="eyebrow">Hobbies</p>
-          <h3 class="display-5 fw-bold section-head">My Hobbies</h3>
+          <h2 class="display-5 fw-bold section-head">My Hobbies</h2>
           <p class="lead">Things I spend my leisure time on.</p>
           <div class="row">
             <div class="col-lg-6 mb-2">
@@ -134,7 +134,7 @@
       <section id="myhighschool" class="highschool-section" aria-labelledby="my-highschool">
         <div class="container">
           <div class="card">
-          <h4 class="display-5 fw-bold section-head">My Highschool</h4>
+          <h2 class="display-5 fw-bold section-head">My Highschool</h2>
           <p class="fs-1">SMK Hamid Khan</p>
           <p class="">SMK Hamid Khan is a secondary school located in Taman Island Glades, Gelugor.</p>
         </div>
@@ -144,37 +144,32 @@
       <section id="contact" class="contact-section" aria-labelledby="contact">
         <div class="container">
           <div class="row align-items-center">
-            <h5 class="display-5 fw-bold section-head">My Contact</h5>
-            <p>Email: leechenying18@gmail.com</p>
-            <p>phone-number:6011-3537-3651</p>
-            <p>You could also fill the form below to contact me</p>
+            <h2 class="display-5 fw-bold section-head">My Contact</h2>
+            <p class="fs-4">Email: leechenying18@gmail.com</p>
+            <p class="fs-4">phone-number:6011-3537-3651</p>
+            <p class="fs-4">You could also fill the form below to contact me</p>
           </div>
 
           <div class="col">
             <div class="card">
               <div class="card-body p-4 p-md-5">
               <form class="contact-form">
-              <div class="row g-3 mb-3">
-                <div class="col-12 mb-3">
                   <label class="form-label" for="name">Name</label>
                   <input class="form-control" id="name" type="text" name="name">
-                </div>
-
-                <div class="col-12 mb-4">
+              
                   <label class="form-label" for="email">Email</label>
                   <input class="form-control" id="email" type="email" name="email">
-                </div>
 
-                <div class="col-12 mb-3">
+                  <div class="mb-2">
                   <label class="form-label" for="message">Message</label>
                   <textarea class="form-control" id="message" name="message"></textarea>
-                </div>
-
+                  </div>
                   <button class="btn btn-primary btn-lg" type="submit">Send message</button>
-              </div>
-            </div>
-          </form>
-          </div>
+               </form>
+             </div>
           </div>
         </div>
       </section>
+    </main>
+  </body>
+  </html>
